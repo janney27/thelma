@@ -1,0 +1,20 @@
+body{background-image: url(img/back.jpeg);
+    background-attachment: fixed;
+    background-size: cover;
+    background-color: sandybrown;
+}
+
+
+.navbar li {
+    float: left; /* Float items left to appear side-by-side */
+}
+
+/* Style the links inside the navigation bar */
+.navbar li a {
+    display: block; /* Make the entire area clickable */
+    color: black;
+    text-align: center;
+    padding: 16px 20px;
+    text-decoration: none
+}
+h1{text-align: center;}

@@ -1,0 +1,9 @@
+body{background-image: url(img/back.jpeg);
+  background-attachment: fixed;
+    background-size: cover;
+    background-color: sandybrown;
+}
+a{text-decoration: none;
+  text-align: left;
+}
+h1{text-align: center;}

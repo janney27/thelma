@@ -1,0 +1,9 @@
+body{background-color: sandybrown;}
+.image1{text-align: center;
+  justify-content: space-between;
+}
+
+a {
+    text-decoration: none;
+    padding: 40px 4px;
+}
